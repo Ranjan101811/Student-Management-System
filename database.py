@@ -1,7 +1,7 @@
 import json
 import os
 
-FILE_NAME = "students.json"
+FILE_NAME = "data/students.json"
 
 def load_students():
     if os.path.exists(FILE_NAME):
